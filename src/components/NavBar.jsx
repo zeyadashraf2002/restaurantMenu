@@ -13,7 +13,7 @@ export default function NavBar({ filterBySearch }) {
   };
 
   return (
-    <Navbar expand="lg" className="bg-dark" data-bs-theme="dark">
+    <Navbar expand="lg" className="navbar-custom" data-bs-theme="dark">
       <Container>
         <Navbar.Brand href="#">
           <div>
@@ -32,15 +32,17 @@ export default function NavBar({ filterBySearch }) {
           <Form className="d-flex">
             <Form.Control
               type="search"
-              placeholder="ابحث عن طبق"
-              className="mx-2"
+              placeholder="ابحث عن طبق..."
+              className="mx-2 search-input"
               aria-label="Search"
               onChange={(e) => setSearchValue(e.target.value)}
               value={searchValue}
             />
-            <Button variant="outline-success" onClick={onSearch}>
-              أبحث
+
+            <Button variant="success" className="search-btn" onClick={onSearch}>
+              بحث
             </Button>
+
           </Form>
         </Navbar.Collapse>
       </Container>

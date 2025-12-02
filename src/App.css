@@ -1,4 +1,95 @@
 .header{
     color: #209c04;
 }
-    
+
+.navbar-custom {
+  background: linear-gradient(90deg, #0f5132, #198754);
+  padding: 10px 0;
+}
+
+.header {
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.category-btn {
+  background-color: #198754;
+  border: none;
+  transition: 0.3s;
+}
+
+.category-btn:hover {
+  transform: translateY(-3px);
+  background-color: #157347;
+}
+.food-card {
+  transition: 0.4s;
+  border-radius: 12px;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.card-animation {
+  animation: fadePop 0.7s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadePop {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.search-input {
+  border-radius: 12px;
+  padding: 10px 15px;
+  border: 2px solid #198754;
+  transition: 0.3s;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #145c38;
+  box-shadow: 0 0 8px rgba(25, 135, 84, 0.4);
+  transform: scale(1.02);
+}
+
+.search-btn {
+  border-radius: 12px;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  transform: translateY(-2px);
+}
+.category-btn {
+  background: linear-gradient(90deg, #198754, #28a745);
+  border: none;
+  padding: 10px 28px;
+  color: white;
+  border-radius: 30px;
+  font-size: 18px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.category-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(90deg, #157347, #1f8f3b);
+}
+
+/* Active button */
+.category-btn.active {
+  background: #0f5132 !important;
+  transform: scale(1.05);
+}

@@ -21,11 +21,16 @@ function App() {
   }
   // filtar by search term (title)
   const filterBySearch = (searchTerm) => {
-    if (searchTerm !== "") {
-     const newArr = items.filter((item) => item.title === searchTerm)
-     setItemData(newArr)
-    }
-  }
+    const term = searchTerm.trim();
+    if (term === "") return;
+
+    const newArr = items.filter((item) =>
+      item.title.includes(term)
+    );
+
+    setItemData(newArr);
+  };
+
 
 
 
